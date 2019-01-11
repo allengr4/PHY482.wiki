@@ -1,0 +1,3 @@
+I plan to research the mechanics of magnetic fields of pulsars. A pulsar is a neutron star that, due to rapid rotation, generates an extremely strong magnetic field. I intend to explore in more detail how this phenomenon impacts the interaction of pulsars with other interstellar objects, particularly other pulsars.
+
+This scope leads is interesting in that the pulsars can be modeled using classical E&M which allows my work on the first project to easily lead into the second project. 
