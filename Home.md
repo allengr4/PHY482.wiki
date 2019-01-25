@@ -12,11 +12,15 @@ The rotation of of the pulsar causes a torroidal magnetic field which constructs
 
 ### [2]:
 
+There are a lot of gaps in my knowledge that must be filled in before I can completely understand this article. More information on superfluids, lattices, and proton/neutron vortexes are needed before if can be fully understood and properly applied.
 
+From what I can glean, within a neutron star, it is possible to construct an object called a proton vortex. This object then creates a strong current, which leads to a powerful magnetic field. 
 
 ### [3]:
 
+This paper further discusses possibility that neutron star mergers result in gamma ray bursts. It suggests that the gamma ray bursts can be a result of a magnetic field. In addition it details the energy levels of expected gamma ray bursts, and checks their consistency with theoretical models of merger mechanisms.
 
+Interestingly, it suggests that observations of neutron star mergers could be confirmed using LIGO, which was still under construction at the time the paper was written. Since LIGO has since been making observations, it may be the case that observations relating to proposal from this paper have been made; opening up another path of research on this subject.
 
 ### [4]:
 
