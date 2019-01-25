@@ -6,7 +6,9 @@ This scope leads is interesting in that the pulsars can be modeled using classic
 
 ### [1]:
 
+Some observed, short duration, gamma ray bursts could be linked to neutron star mergers. This conclusion is brought into questions, since, in some cases, X-ray flares were detected after the gamma ray bursts, which is inconsistent with the theoretical models of the system after the merger takes place. Due to this inconsistency, a new postmerger model is constructed and proposed, consisting of a pulsar surrounded by a torus of gas.
 
+The rotation of of the pulsar causes a torroidal magnetic field which constructs the post merger object. This theoretical model is clearly outlined in the paper using E&M phenomenons and classical mechanics.
 
 ### [2]:
 
