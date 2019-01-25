@@ -24,7 +24,9 @@ Interestingly, it suggests that observations of neutron star mergers could be co
 
 ### [4]:
 
+This paper proposes various models of gamma ray bursts from theoretical formation processes of strongly magnetic neutron stars from the merger of smaller neutron stars. The theoretical model proposes that the kinetic energy from the rotation of a pulsar is lost via the process of magnetic dipole radiation resulting in a gamma ray burst.
 
+The paper further discusses constraints placed on these processes by the existing stellar models. This analysis grounds the theoretical model in observational data and allows more exploration of observations documented elsewhere.
 
 ## Papers:
 
