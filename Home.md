@@ -2,6 +2,22 @@ I plan to research the mechanics of magnetic fields of pulsars. A pulsar is a ne
 
 This scope leads is interesting in that the pulsars can be modeled using classical E&M which allows my work on the first project to easily lead into the second project. 
 
+## Analysis on Papers:
+
+### [1]:
+
+
+
+### [2]:
+
+
+
+### [3]:
+
+
+
+### [4]:
+
 
 
 ## Papers:
